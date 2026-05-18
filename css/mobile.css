@@ -1,0 +1,123 @@
+/* ═══ MOBILE & RESPONSIVE — SA.Exams 2026 ═══ */
+
+@media (max-width: 768px) {
+    .float-actions {
+        top: auto;
+        bottom: 20px;
+        left: 50%;
+        transform: translateX(-50%);
+        gap: 6px;
+        background: rgba(8,8,12,0.85);
+        backdrop-filter: blur(20px);
+        -webkit-backdrop-filter: blur(20px);
+        padding: 8px 12px;
+        border-radius: 99px;
+        border: 1px solid rgba(255,255,255,0.06);
+        box-shadow: 0 8px 30px rgba(0,0,0,0.4);
+    }
+
+    .float-pill {
+        width: 42px; height: 42px;
+        font-size: 1rem;
+    }
+
+    .float-pill .pill-tooltip { display: none; }
+
+    .float-account {
+        top: 16px;
+        left: 16px;
+    }
+
+    .float-avatar {
+        width: 40px; height: 40px;
+        font-size: 1rem;
+    }
+
+    .main {
+        padding: 16px 14px 100px;
+        max-width: 100%;
+    }
+
+    .page-title { font-size: 1.2rem; }
+    .page-head { margin-bottom: 1rem; }
+
+    .form-grid { grid-template-columns: 1fr 1fr; }
+    .form-grid .field-wrap:first-child { grid-column: 1 / -1; }
+
+    .opts { grid-template-columns: 1fr; }
+
+    .stats-row { grid-template-columns: repeat(2, 1fr); gap: 0.5rem; }
+
+    .exam-card { flex-wrap: wrap; }
+    .exam-card-actions { width: 100%; justify-content: flex-end; }
+
+    .data-table { overflow-x: auto; }
+    .data-table table { min-width: 520px; }
+
+    .rpt-header-card { flex-direction: column; text-align: center; }
+    .rpt-meta { justify-content: center; }
+
+    .builder-footer { flex-direction: column; gap: 0.5rem; }
+    .builder-footer .btn { width: 100%; justify-content: center; }
+
+    .empty-state { padding: 2rem 1rem; }
+
+    .leaderboard-wrap .lb-name { font-size: 0.82rem; }
+
+    .toast-area { top: auto; bottom: 90px; right: 14px; left: 14px; }
+
+    .account-dropdown {
+        position: fixed;
+        top: auto;
+        bottom: 0;
+        left: 0;
+        right: 0;
+        border-radius: var(--radius-xl) var(--radius-xl) 0 0;
+        min-width: 100%;
+        padding: 12px 16px 24px;
+        transform: translateY(100%);
+    }
+    .account-dropdown.show {
+        transform: translateY(0);
+    }
+}
+
+@media (max-width: 480px) {
+    .form-grid { grid-template-columns: 1fr; }
+    .stat-box .val { font-size: 1.4rem; }
+    .modal { padding: 1.5rem; border-radius: var(--radius); }
+}
+
+/* Exam page mobile */
+@media (max-width: 900px) and (orientation: portrait) {
+    .split-login { flex-direction: column; }
+    .split-visual {
+        display: flex; flex: none; min-height: 250px;
+        height: auto; padding: 2rem 1.5rem;
+        flex-direction: column; overflow: visible;
+    }
+    .split-visual::after {
+        top: auto; bottom: -50px; right: 0; left: 0;
+        width: 100%; height: 51px;
+        background-image: url('data:image/svg+xml;utf8,<svg viewBox="0 0 100 50" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg"><path d="M0,0 C30,60 70,10 100,50 L100,0 Z" fill="%2308080c"/></svg>');
+        background-size: 100% 100%; background-color: transparent;
+    }
+    .split-visual .sv-features { display: none; }
+    .split-form {
+        flex: none; padding: 2rem 1rem 1.5rem;
+        flex-direction: column; align-items: center; justify-content: flex-start; min-height: 0;
+    }
+    .form-panel { max-width: none; padding: 0 0.5rem; flex: 1; }
+    .form-title { font-size: 1.2rem; }
+}
+
+@media (max-width: 768px) {
+    .q-card-content { grid-template-columns: 1fr; gap: 1.5rem; }
+    .exam-bar { padding: 0 0.75rem; height: 50px; }
+    .eb-title { font-size: 0.78rem; max-width: 110px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+    .exam-body { padding: 0.75rem; }
+    .q-card { padding: 1rem; }
+    .q-txt { font-size: 0.95rem; padding: 1rem; }
+    .q-nav { gap: 10px; }
+    .lofi-btn { bottom: 80px; right: 14px; width: 40px; height: 40px; }
+}
